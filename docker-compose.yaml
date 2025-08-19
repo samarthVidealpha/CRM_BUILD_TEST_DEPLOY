@@ -1,0 +1,13 @@
+services:
+  web:
+    build: .
+    container_name: media-server
+    env_file:
+      - .env
+    ports:
+      - "1987:1987"
+    volumes:
+      - ./media:/app/media
+
+volumes:
+  media:

@@ -1,0 +1,39 @@
+syntax = "proto3";
+
+message Transaction {
+  string orderId = 1;
+  string registrationName = 2;
+  string requestIp = 3;
+  string requestedFromApp = 4;
+  string requestTimestampInUTC = 5;
+  string userId = 6;
+  string customerToken = 7;
+  string traceId = 8;
+  string intent = 9;
+  string orderType = 10;
+  string orderStatus = 11;
+  double amount = 12;
+  string currencyUnit = 13;
+  string paymentMethod = 14;
+  string paymentProcessor = 15;
+  double processedAmount = 16;
+  string processedCurrency = 17;
+  double fee = 18;
+  double feeIncluded = 19;
+  string feeType = 20;
+  string currency = 21;
+  double conversionRate = 22;
+  string gateway = 23;
+  string createdAt = 24;
+  string updatedAt = 25;
+  bool executionCompleted = 26;
+  bool mt5Synced = 27;
+  string mt5Id = 28;
+  int32 adminApproved = 29;
+  string adminIp = 30;
+  string rejectionReason = 31;
+  string signatureUrl = 32;
+  string approvedAt = 33;
+  string adminName = 34;
+  string remarks = 35;
+}

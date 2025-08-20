@@ -1,0 +1,42 @@
+{% extends 'emails/mail_base.html' %}
+{% block content %}
+<div class="content">
+    <p class="mb-16px">
+        <strong>Dear Admin</strong>
+    </p>
+    <p class="mb-12px">
+        Deposit request is placed at CRM for Review. Please find the details below.
+    </p>
+
+    <table class="styled-table">
+        <tr>
+            <th>Amount</th>
+            <td>{{ amount }}</td>
+        </tr>
+        <tr>
+            <th>MT5 ID</th>
+            <td>{{ mt5Id }}</td> 
+        </tr>
+        <tr>
+            <th>Method</th>
+            <td>{{ method }}</td>
+        </tr>
+        <tr>
+            <th>Order Id</th>
+            <td>{{ orderId }}</td>
+        </tr>
+        <tr>
+            <th>Full Name</th>
+            <td>{{ fullName }}</td>
+        </tr>
+        <tr>
+            <th>Email</th>
+            <td>{{ email }}</td>
+        </tr>
+        <tr>
+            <th>User Id</th>
+            <td>{{ userId }}</td>
+        </tr>
+    </table>
+</div>
+{% endblock %}

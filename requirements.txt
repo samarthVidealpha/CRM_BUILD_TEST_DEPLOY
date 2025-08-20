@@ -1,0 +1,14 @@
+Django==4.2.2
+django-cors-headers==4.1.0
+firebase-admin==6.2.0
+gunicorn==21.2.0
+mysql-connector-python==8.3.0
+pycountry==22.3.5
+pytz==2024.1
+redis==5.0.7
+requests==2.31.0
+schedule==1.2.1
+whitenoise==6.5.0
+pyarmor
+python-dotenv
+ecommpay-sdk

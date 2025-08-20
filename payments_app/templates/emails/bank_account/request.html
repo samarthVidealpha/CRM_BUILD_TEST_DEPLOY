@@ -1,0 +1,34 @@
+{% extends 'emails/mail_base.html' %}
+{% block content %}
+<div class="content">
+    <p class="mb-16px">
+        <strong>Dear Admin</strong>
+    </p>
+    <p class="mb-12px">
+        Bank account request is placed at CRM for Review. Please find the details below.
+    </p>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <td>{{ fullName }}</td>
+        </tr>
+        <tr>
+            <th>Email</th>
+            <td>{{ email }}</td>
+        </tr>
+        <tr>
+            <th>Beneficiary IBAN</th>
+            <td>{{ ibanNumber }}</td>
+        </tr>
+        <tr>
+            <th>Beneficiary A/C</th>
+            <td>{{ accountNumber }}</td>
+        </tr>
+        <tr>
+            <th>External User Id</th>
+            <td>{{ userId }}</td>
+        </tr>
+    </table>
+</div>
+{% endblock %}

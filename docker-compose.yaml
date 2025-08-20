@@ -1,0 +1,22 @@
+services:
+  web:
+    build: .
+    container_name: crm_payments
+    environment:
+      - REDIS_HOST=host.docker.internal
+    ports:
+      - "1887:1887"
+    volumes:
+      - "D:/applications/crm_payments/app_data:/app/app_data"
+      - "D:/applications/crm_media/media:/app/app_data/media_path"
+      - "D:/applications/crm_payments/app_data/logs/console:/app/logs"
+
+    logging:
+      driver: local
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+volumes:
+  app_data:
+  media_path:

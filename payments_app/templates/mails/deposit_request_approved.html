@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APM Capital LTD</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+        }
+
+        .header img {
+            max-width: 100px;
+        }
+
+        .content {
+            background-color: #f9f9f9;
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .content p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+
+        .content b {
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 14px;
+            text-align: left;
+        }
+
+        .styled-table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        .styled-table th,
+        .styled-table td {
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+
+        .styled-table th {
+            background-color: #f2f2f2;
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div>
+            {% load static %}
+            <img src="https://crmpayments.apmcapital.ae/static/images/apmlogo.png"
+                alt="APM Capital Logo">
+        </div>
+        <div class="content">
+            <h2>Deposit request updated at CRM</h2>
+            <table class="styled-table">
+                <tr>
+                    <th>Amount</th>
+                    <td>{{ amount }}</td>
+                </tr>
+                <tr>
+                    <th>MT5 ID</th>
+                    <td>{{ mt5Id }}</td>
+                </tr>
+                <tr>
+                    <th>Method</th>
+                    <td>{{ method }}</td>
+                </tr>
+                <tr>
+                    <th>Order Id</th>
+                    <td>{{ orderId }}</td>
+                </tr>
+                <tr>
+                    <th>Status</th>
+                    {% if adminApproved == 1 %}
+                    <td style="color: green;">Approved</td>
+                    {% else %}
+                    <td style="color: red;">Rejected</td>
+                    {% endif %}
+                </tr>
+                {% if rejectionReason %}
+                <tr>
+                    <th>Rejection Reason</th>
+                    <td >{{ rejectionReason }}</td>
+                </tr>
+                {% endif %}
+            </table>
+            <br>
+            <p> Kind regards,</b>
+                <br>
+            <p><b>APM Capital Team</b></p>
+
+        </div>
+
+
+    </div>
+
+</body>
+
+</html>

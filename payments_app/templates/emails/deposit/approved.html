@@ -1,0 +1,48 @@
+{% extends 'emails/mail_base.html' %}
+{% block content %}
+<div class="content">
+    <p class="mb-16px">
+        <strong>Dear {{ firstName }} {{ lastName }}</strong>
+    </p>
+    <p class="mb-12px">
+        Your deposit request is 
+        {% if adminApproved == 1 %}
+        <span>Approved</span>
+        {% else %}
+        <span>Rejected</span>
+        {% endif %}
+    </p>
+    <table class="styled-table">
+        <tr>
+            <th>Amount</th>
+            <td>{{ amount }}</td>
+        </tr>
+        <tr>
+            <th>MT5 ID</th>
+            <td>{{ mt5Id }}</td>
+        </tr>
+        <tr>
+            <th>Method</th>
+            <td>{{ method }}</td>
+        </tr>
+        <tr>
+            <th>Order Id</th>
+            <td>{{ orderId }}</td>
+        </tr>
+        <tr>
+            <th>Status</th>
+            {% if adminApproved == 1 %}
+            <td style="color: green;">Approved</td>
+            {% else %}
+            <td style="color: red;">Rejected</td>
+            {% endif %}
+        </tr>
+        {% if rejectionReason %}
+        <tr>
+            <th>Rejection Reason</th>
+            <td >{{ rejectionReason }}</td>
+        </tr>
+        {% endif %}
+    </table>
+</div>
+{% endblock %}

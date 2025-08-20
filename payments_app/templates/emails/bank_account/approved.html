@@ -1,0 +1,41 @@
+{% extends 'emails/mail_base.html' %}
+{% block content %}
+<div class="content">
+    <p class="mb-16px">
+        <strong>Dear {{ firstName }} {{ lastName }}</strong>
+    </p>
+    <p class="mb-12px">
+        Your Bank account request is 
+        {% if adminApproved == 1 %}
+        <span>Approved</span>
+        {% else %}
+        <span>Rejected</span>
+        {% endif %}
+    </p>
+
+    <table>
+        <tr>
+            <th>Beneficiary IBAN</th>
+            <td>{{ ibanNumber }}</td>
+        </tr>
+        <tr>
+            <th>Beneficiary A/C</th>
+            <td>{{ accountNumber }}</td>
+        </tr>
+        <tr>
+            <th>Status</th>
+            {% if adminApproved == 1 %}
+            <td style="color: green;">Approved</td>
+            {% else %}
+            <td style="color: red;">Rejected</td>
+            {% endif %}
+        </tr>
+        {% if rejectionReason %}
+        <tr>
+            <th>Rejection Reason</th>
+            <td >{{ rejectionReason }}</td>
+        </tr>
+        {% endif %}
+    </table>
+</div>
+{% endblock %}

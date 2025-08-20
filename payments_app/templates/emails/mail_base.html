@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APM Markets</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Open Sans", "Helvetica Neue", sans-serif;
+            background-color: #F8F8F8;
+
+            padding: 24px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            line-height: 1.85;
+        }
+
+        .container {
+            max-width: 720px;
+            border-radius: 12px;
+        }
+
+        .container .image-container {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .container .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .container .content .heading {
+            font-size: 22px;
+        }
+
+        .container .content p {
+            font-size: 14px;
+        }
+
+        .container .footer p,
+        .container .footer p strong,
+        .container .footer p a {
+            font-size: 14px;
+        }
+
+        .divider {
+            border-top: 1px solid #ddd;
+            width: 100%;
+            margin: 24px 0;
+        }
+
+        .container .content table {
+            width: 100%;
+            margin-top: 16px;
+            border-collapse: collapse;
+            background-color: #fafafa;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .container .content table tr td,
+        .container .content table tr th {
+            padding: 6px 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+            overflow: hidden;
+        }
+
+        .container .content table tr td {}
+
+        .container .content table tr th {
+            background-color: #f0f0f0;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .mb-12px {
+            margin-bottom: 12px;
+        }
+
+        .mb-16px {
+            margin-bottom: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="image-container">
+            <img src="https://apm-uk-crm.web.app/img/email/email_header_white.png" alt="APM Markets">
+        </header>
+
+        {% block content %} {% endblock %}
+
+        <footer class="footer" style="margin-top: 28px;">
+            <p class="mb-12px"><strong>Customer Service</strong></p>
+            <p>
+                If you have any questions, please don't hesitate to contact our <strong>client services team.</strong>
+            </p>
+
+            <p>
+                Just send an email to <a href="mailto:support@apmmarkets.com">support@apmmarkets.com</a>
+                and we will get back to you as soon as we possibly can.
+            </p>
+
+            <p class="mb-12px">
+                Alternatively, please call <a href="tel:+4402033262131">+44 (0)20 3326 2131</a>.
+            </p>
+
+            <p class="mb-12px">
+                We wish you success in your trading journey.
+            </p>
+
+            <p>
+                <strong>Kind regards,</strong><br>
+                Your APM Markets Team<br><br>
+                APM Markets<br>
+                Canvas, 8 Albemarle Way,<br>
+                London, EC1V 4JB,<br>
+                United Kingdom
+            </p>
+
+            <div class="divider"></div>
+
+            <p class="mb-16px">
+                <strong>Risk Warning:</strong> CFDs and Spread Bets are complex instruments and come with a high risk of
+                losing money
+                rapidly due to leverage.<br>
+                <strong>Approximately 80% of retail client accounts lose money when trading in CFDs and Spread
+                    Bets.</strong><br>
+            </p>
+
+            <p class="mb-16px">
+                You should consider whether you understand how CFDs and Spread Bets work and whether you can afford to
+                take the high risk of losing your money.
+            </p>
+
+            <p class="mb-16px">
+                APM Markets is a trading name of APM Capital Markets Limited.
+            </p>
+
+            <p class="mb-16px">
+                APM Capital Markets Limited is a company registered in England and Wales under register number
+                03148972.<br>
+                APM Capital Markets Limited is authorised and regulated by the Financial Conduct Authority, FCA Register
+                number 184333.
+            </p>
+
+            <p class="">
+                This e-mail contains confidential information or information belonging to APM Capital Markets Limited
+                and is intended solely for the addressees.
+            </p>
+            <p>
+                The unauthorised disclosure, use, dissemination or copying (either whole or partial) of this e-mail, or
+                any information it contains, is prohibited.
+            </p>
+            <p class="mb-16px">
+                E-mails are susceptible to alteration and their integrity cannot be guaranteed.
+            </p>
+            <p>
+                APM Capital Markets Limited shall not be liable for this e-mail if modified or falsified.
+            </p>
+            <p>
+                If you are not the intended recipient of this e-mail, please delete it immediately from your system and
+                notify the sender of the wrong delivery and the mail deletion.
+            </p>
+        </footer>
+    </div>
+</body>
+
+</html>
